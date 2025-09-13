@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | Neka.ng</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/images/fav.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-82x82.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/icon-16x16.png">
+    
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Page CSS -->
+    <link rel="stylesheet" href="assets/css/main.css">
+
+    
+    <!-- Scripts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+
+</head>
+<body class="bg-white min-h-screen flex flex-col">
+
+    <!-- Main Content -->
+    <main class="flex-1 flex items-center justify-center px-6 py-12">
+        <div class="max-w-4xl mx-auto text-center">
+            <!-- Floating Elements -->
+            <div class="relative mb-12">
+                <div class="absolute -top-10 -left-10 floating-animation opacity-20">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center">
+                        <span class="text-2xl">🔍</span>
+                    </div>
+                </div>
+                <div class="absolute -top-5 -right-8 floating-animation opacity-25" style="animation-delay: -2s;">
+                    <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                        <span class="text-lg">❓</span>
+                    </div>
+                </div>
+                
+                <!-- 404 Number -->
+                <div class="slide-up">
+                    <h1 class="text-8xl lg:text-9xl font-bold text-green-600 mb-4">404</h1>
+                </div>
+            </div>
+            
+            <!-- Error Message -->
+            <div class="fade-in mb-8">
+                <h2 class="text-3xl lg:text-4xl font-semibold text-gray-800 mb-4">
+                    Oops! Page Not Found
+                </h2>
+                <p class="text-xl text-gray-600 mb-6 max-w-2xl mx-auto leading-relaxed">
+                    The link you followed seems to be invalid or the page may have been moved. 
+                    Don't worry, it happens to the best of us!
+                </p>
+            </div>
+            
+            <!-- Suggestions -->
+            <div class="bounce-in mb-12">
+                <div class="bg-green-50 border-2 border-green-200 rounded-2xl p-8 max-w-2xl mx-auto">
+                    <h3 class="text-2xl font-semibold text-green-800 mb-4">What can you do?</h3>
+                    <div class="space-y-3 text-left">
+                        <div class="flex items-center space-x-3">
+                            <span class="text-green-600 text-xl">✓</span>
+                            <span class="text-gray-700">Double-check the URL for any typos</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <span class="text-green-600 text-xl">✓</span>
+                            <span class="text-gray-700">Go back to our homepage and start fresh</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <span class="text-green-600 text-xl">✓</span>
+                            <span class="text-gray-700">Contact us if you think this is an error</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Action Buttons -->
+            <div class="fade-in">
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="/" 
+                       class="bg-green-600 text-white hover:bg-green-700 px-8 py-4 rounded-xl font-semibold text-lg transition-all duration-300 transform hover:scale-105 pulse-green shadow-lg">
+                        🏠 Go to Homepage
+                    </a>
+                    <button onclick="history.back()" 
+                            class="border-2 border-green-600 text-green-600 hover:bg-green-600 hover:text-white px-8 py-4 rounded-xl font-semibold text-lg transition-all duration-300">
+                        ← Go Back
+                    </button>
+                </div>
+                
+                <p class="text-gray-500 mt-6">
+                    Or contact us at <a href="mailto:lemmaiot.pr@gmail.com" class="text-green-600 hover:underline">lemmaiot.pr@gmail.com</a>
+                </p>
+            </div>
+            
+            <!-- Nigerian Pride Element -->
+            <div class="fade-in mt-16">
+                <div class="inline-flex items-center space-x-4 bg-green-100 border-2 border-green-600 rounded-full px-6 py-3">
+                    <span class="text-2xl">🇳🇬</span>
+                    <span class="text-green-800 font-semibold">Still Proudly Nigerian</span>
+                    <span class="text-2xl">🇳🇬</span>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Simple Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex items-center justify-center space-x-3 mb-4">
+                <span class="text-xl font-bold">Neka.ng</span>
+            </div>
+            <p class="text-gray-400 mb-4">The platform empowering Nigerian SMEs to share and host their custom projects</p>
+            <p class="text-gray-500 text-sm">&copy; 2025 Neka.ng - Made with ❤️ by <a href="https://lemmaiot.com.ng/request">LemmaIoT</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Add hover effects to buttons
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('a, button');
+            
+            buttons.forEach(button => {
+                button.addEventListener('mouseenter', function() {
+                    if (this.classList.contains('bg-green-600')) {
+                        this.style.transform = 'scale(1.05) translateY(-2px)';
+                        this.style.boxShadow = '0 15px 30px rgba(13, 127, 60, 0.3)';
+                    }
+                });
+                
+                button.addEventListener('mouseleave', function() {
+                    if (this.classList.contains('bg-green-600')) {
+                        this.style.transform = 'scale(1)';
+                        this.style.boxShadow = '0 8px 20px rgba(0, 0, 0, 0.2)';
+                    }
+                });
+            });
+        });
+        
+        // Add some interactive elements
+        document.querySelector('h1').addEventListener('click', function() {
+            this.style.transform = 'rotate(360deg)';
+            this.style.transition = 'transform 1s ease-in-out';
+            setTimeout(() => {
+                this.style.transform = 'rotate(0deg)';
+            }, 1000);
+        });
+    </script>
+    
+
+</body>
+</html>
