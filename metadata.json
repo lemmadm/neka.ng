@@ -1,0 +1,6 @@
+{
+  "name": "Neka.ng",
+  "description": "Mini hosting platform empowering Nigerian SMEs to host and share custom projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
